@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2
+
+- Hardened skill text for directory review.
+- Kept the package focused on evidence-first software-engineering guidance.
+
 ## 0.3.1
 
 - Simplified public-facing text for directory review.
