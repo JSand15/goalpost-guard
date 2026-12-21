@@ -1,17 +1,19 @@
 # Goalpost Guard
 
-Claude Code plugin for detecting suspicious weakening of tests and preserving lightweight local verification evidence.
+Goalpost Guard is a local Claude Code plugin for keeping engineering claims tied to observable evidence.
 
-## Status
+## Safety and privacy
 
-Initial scaffold only. The complete plugin specification still needs to be integrated before directory submission.
+- No network calls.
+- Hook failures fail open so the plugin cannot strand a session.
+- Local session ledgers contain limited command metadata and paths, with redaction and truncation.
+- Project ledgers are gitignored.
+- The plugin does not intentionally transmit project data to an external service.
 
-## Development
+## Current release
 
-Python 3.9+ and standard library only.
+Version 0.1.0 is the initial foundation. It vendors integrity-core under core/ic_core and provides evidence-oriented guidance plus local hook telemetry.
 
-Validate with:
+## Directory readiness
 
-    claude plugin validate .
-
-The final release must also pass the plugin evaluation suite, cross-platform hook tests, privacy review, and the directory portal's validation/security scan.
+Run `claude plugin validate .` before submission. The Claude directory portal performs additional validation and a security scan.
