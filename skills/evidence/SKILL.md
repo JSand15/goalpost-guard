@@ -1,14 +1,12 @@
 ---
 name: evidence
-description: Show what Claude actually ran and changed this session as a concise evidence table. Use when the user says /evidence, asks what was run, asks whether tests were run, asks for proof, or is preparing a pull request.
+description: Use when the user asks what was actually run, whether tests passed, or wants evidence for a pull request.
 ---
 
 # Evidence
 
-Run the bundled evidence script and present its output.
+Use the Goalpost Guard session ledger when available.
 
-Rules:
-- Report recorded commands, edited files, and pass/fail status.
-- Distinguish ledger evidence from conversation statements.
-- If the ledger is missing, say so and do not invent entries.
-- Never claim a test passed unless the ledger records a successful test command.
+Report recorded commands, edited paths, test pass/fail state, and whether a successful test run followed the latest implementation edit.
+
+Never turn an assistant statement into evidence. If the ledger is unavailable, say so.
