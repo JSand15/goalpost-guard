@@ -1,6 +1,6 @@
 ---
 name: evidence
-description: Use when the user asks what was verified, whether tests passed, or wants evidence for a pull request.
+description: Use when the user asks what was verified, whether tests passed, or wants evidence for a software change.
 ---
 
 # Evidence
