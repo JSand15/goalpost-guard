@@ -1,19 +1,27 @@
 # Goalpost Guard
 
-Goalpost Guard is a local Claude Code plugin for keeping engineering claims tied to observable evidence.
+Goalpost Guard is a Claude plugin for keeping software-engineering claims tied to evidence.
 
-## Safety and privacy
+## What it does
 
-- No network calls.
-- Hook failures fail open so the plugin cannot strand a session.
-- Local session ledgers contain limited command metadata and paths, with redaction and truncation.
-- Project ledgers are gitignored.
-- The plugin does not intentionally transmit project data to an external service.
+The plugin ships instruction-only skills that help Claude:
 
-## Current release
+- protect tests from being weakened merely to make a suite green;
+- distinguish a real test failure from a test that is genuinely incorrect;
+- require a relevant test run after implementation changes before claiming that tests pass;
+- separate recorded evidence from conversational confidence;
+- report what was actually tested, what changed, and what remains unverified.
 
-Version 0.1.0 is the initial foundation. It vendors integrity-core under core/ic_core and provides evidence-oriented guidance plus local hook telemetry.
+## Privacy
 
-## Directory readiness
+This release is instruction-only. It does not ship command hooks, local executables, MCP servers, network clients, or telemetry.
 
-Run `claude plugin validate .` before submission. The Claude directory portal performs additional validation and a security scan.
+## Skills
+
+- `skills/goalpost-guard/` — general evidence-first completion and verification guidance.
+- `skills/test-integrity/` — guidance for evaluating and fixing test changes.
+- `skills/evidence/` — guidance for reporting concrete evidence.
+
+## Directory validation
+
+Validate the plugin in the Claude developer portal before submission. The portal performs additional validation and security checks.
