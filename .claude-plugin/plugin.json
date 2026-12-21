@@ -1,0 +1,8 @@
+{
+  "name": "goalpost-guard",
+  "version": "0.1.0",
+  "description": "Protects tests and engineering claims from silent weakening by surfacing suspicious edits and missing verification.",
+  "author": {"name": "Jeevun Sandhu"},
+  "license": "MIT",
+  "repository": "https://github.com/JSand15/goalpost-guard"
+}
