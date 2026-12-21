@@ -1,20 +1,19 @@
 # Changelog
 
+## 0.3.3
+
+- Rewrote the README in plain prose.
+- Moved the listing icon to the top level of the repository.
+- Cleaned up repository housekeeping files.
+
 ## 0.3.2
 
-- Hardened skill text for directory review.
-- Kept the package focused on evidence-first software-engineering guidance.
-
-## 0.3.1
-
-- Simplified public-facing text for directory review.
-- Kept the plugin focused on evidence-first software-engineering guidance.
+- Tightened the wording of the three skills.
 
 ## 0.3.0
 
-- Reworked the plugin as a directory-compatible, instruction-only package.
-- Focused the plugin on evidence-first software-engineering skills.
+- Reduced the package to three guidance-only skills.
 
 ## 0.1.0
 
-- Initial plugin scaffold.
+- First version.
